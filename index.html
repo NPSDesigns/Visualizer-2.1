@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Rainbow Beat Visualizer</title>
+  <meta name="theme-color" content="#000000" />
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <canvas id="canvas"></canvas>
+
+    <header id="topbar">
+      <h1>Rainbow Beat</h1>
+      <span class="chip" id="fpsChip" title="FPS">—</span>
+    </header>
+
+    <div class="fab-container">
+      <button id="micBtn" class="fab" aria-label="Enable microphone" title="Enable microphone">
+        <span class="material-icon">mic</span>
+      </button>
+      <button id="permBtn" class="fab mini" aria-label="Enable motion" title="Enable motion">
+        <span class="material-icon">screen_rotation</span>
+      </button>
+      <button id="infoBtn" class="fab mini" aria-label="Help" title="Help">
+        <span class="material-icon">help</span>
+      </button>
+    </div>
+
+    <div id="snackbar" role="status" aria-live="polite"></div>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
